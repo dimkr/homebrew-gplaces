@@ -2,9 +2,9 @@ class Gplaces < Formula
   desc "Terminal based Gemini client"
   homepage "https://github.com/dimkr/gplaces"
   url homepage,
-      tag:        "v0.20.5",
+      tag:        "v0.20.6",
       branch:     "gemini",
-      revision:   "30c8025ad27a1c702ba8d7eec786164641cfade7",
+      revision:   "a9ff5798a73780033daedde4f6eb223475d3477f",
       using:      :git,
       submodules: true
   license "GPL-3.0-or-later"
